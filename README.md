@@ -1,5 +1,16 @@
 # Test: are efect o „sintaxă” de tip comandă într-un prompt?
 
+**Summary (English, AI-assisted translation; the Romanian text is authoritative).**
+A preregistered test of a claim from online prompt discussions: that a command-style line such as `//Dev_Lab_Op_Mode --creative`, written at the start of a new chat, activates a special "mode" and steers a language model better than an ordinary instruction. Five small local models (4–8B parameters; Gemma, Qwen, Mistral, Granite, Phi), no system prompt, run in LM Studio on a laptop CPU. Two Romanian tasks (five names for a café; the first paragraph of a story), four conditions differing only in the first line: no line, the tested line, the plain instruction "Answer as creatively as possible.", and a placebo line of the same form with an invented mode (`//Zq_Rt_Op_Mode --creative`). 800 answers; paragraph originality was scored 1–5 blind by two local AI judges. Hypotheses, tests and symmetric decision rules were fixed in the Git tag `preinregistrare-v1` before data collection (the repository was then private, so the tag is not independent proof of the timeline); the pre-run audit was done by a separate AI tool, not by human peer review.
+
+- Compared with no line, the tested line raised originality by +0.45 on the 1–5 scale (95% CI 0.33 to 0.57), in the same direction for all five models; name diversity did not differ.
+- Compared with the placebo, no statistically significant difference was detected on either primary outcome (which does not prove equivalence).
+- The plain instruction did better than the tested line on both outcomes (originality −0.26, 95% CI −0.39 to −0.12; name diversity −0.040).
+
+**Under the preregistered rules, the claim is not supported by this experiment.** The design cannot separate the word "creative" from the command form, and the results concern these five small models, these two tasks and automated judges. Report (Romanian): [raport/raport_test_sintaxa_prompt.pdf](raport/raport_test_sintaxa_prompt.pdf). *Status: completed.*
+
+---
+
 Un experiment mic, reproductibil, care verifică o afirmație întâlnită în discuții despre prompturi: că o linie de forma
 
 ```
