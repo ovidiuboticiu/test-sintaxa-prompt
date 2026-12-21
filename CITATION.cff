@@ -18,9 +18,7 @@ keywords:
   - placebo control
   - LLM-as-a-judge
   - permutation test
-license:
-  - CC-BY-4.0
-  - MIT
+license: CC-BY-4.0
 preferred-citation:
   type: report
   authors:
