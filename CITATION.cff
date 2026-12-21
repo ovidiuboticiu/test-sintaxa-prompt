@@ -6,6 +6,7 @@ authors:
   - family-names: "Boticiu"
     given-names: "Ovidiu"
 version: 1.0.2
+doi: 10.5281/zenodo.25495419
 date-released: 2026-12-21
 url: "https://github.com/ovidiuboticiu/test-sintaxa-prompt"
 repository-code: "https://github.com/ovidiuboticiu/test-sintaxa-prompt"
@@ -26,4 +27,5 @@ preferred-citation:
       given-names: "Ovidiu"
   title: "Are o „sintaxă de comandă” vreun efect asupra creativității unui model de limbaj? Un experiment preînregistrat cu linia //Dev_Lab_Op_Mode --creative pe cinci modele locale"
   year: 2026
-  url: "https://github.com/ovidiuboticiu/test-sintaxa-prompt/blob/main/raport/raport_test_sintaxa_prompt.pdf"
+  doi: 10.5281/zenodo.25495419
+  url: "https://doi.org/10.5281/zenodo.25495419"
