@@ -68,7 +68,7 @@ git show preinregistrare-v1 --stat
 | `data/` | Datele brute: 800 de răspunsuri, 1.600 de note ale evaluatorilor, datele pilot |
 | `results/` | Raportul generat automat de analiză (`raport.md`, `rezumat.json`) |
 | `raport/` | Raportul științific (PDF și sursa Markdown) și fișierele de construire |
-| `RELEASE_NOTES_v1.0.0.md`, `RELEASE_NOTES_v1.0.1.md` | Ce conține fiecare versiune publică |
+| `RELEASE_NOTES_v1.0.*.md` | Ce conține fiecare versiune publică |
 | `CITATION.cff`, `LICENSES.md` | Citare și licențe |
 | `SHA256SUMS.txt` | Sumele de control ale datelor și ale raportului |
 

@@ -5,8 +5,8 @@ title: "Test sintaxă prompt: experiment preînregistrat cu linia //Dev_Lab_Op_M
 authors:
   - family-names: "Boticiu"
     given-names: "Ovidiu"
-version: 1.0.1
-date-released: 2026-11-25
+version: 1.0.2
+date-released: 2026-12-21
 url: "https://github.com/ovidiuboticiu/test-sintaxa-prompt"
 repository-code: "https://github.com/ovidiuboticiu/test-sintaxa-prompt"
 abstract: "Preregistered experiment testing whether the command-like prompt line //Dev_Lab_Op_Mode --creative affects the creativity of five local language models, compared with no instruction, a plain-language instruction and a placebo line of the same form. 800 generations, blind scoring by two automatic judges, paired permutation tests with Holm correction. Research assisted by AI; without human peer review."
