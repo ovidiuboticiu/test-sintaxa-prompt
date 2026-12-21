@@ -1,5 +1,7 @@
 # Test: are efect o „sintaxă” de tip comandă într-un prompt?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25495419.svg)](https://doi.org/10.5281/zenodo.25495419)
+
 **Summary (English, AI-assisted translation; the Romanian text is authoritative).**
 A preregistered test of a claim from online prompt discussions: that a command-style line such as `//Dev_Lab_Op_Mode --creative`, written at the start of a new chat, activates a special "mode" and steers a language model better than an ordinary instruction. Five small local models (4–8B parameters; Gemma, Qwen, Mistral, Granite, Phi), no system prompt, run in LM Studio on a laptop CPU. Two Romanian tasks (five names for a café; the first paragraph of a story), four conditions differing only in the first line: no line, the tested line, the plain instruction "Answer as creatively as possible.", and a placebo line of the same form with an invented mode (`//Zq_Rt_Op_Mode --creative`). 800 answers; paragraph originality was scored 1–5 blind by two local AI judges. Hypotheses, tests and symmetric decision rules were fixed in the Git tag `preinregistrare-v1` before data collection (the repository was then private, so the tag is not independent proof of the timeline); the pre-run audit was done by a separate AI tool, not by human peer review.
 
@@ -167,7 +169,7 @@ sha256sum -c SHA256SUMS.txt
 
 ## Cum citezi
 
-Boticiu, O. (2026). *Are o „sintaxă de comandă” vreun efect asupra creativității unui model de limbaj? Un experiment preînregistrat cu linia //Dev_Lab_Op_Mode --creative pe cinci modele locale.* Raport tehnic de cercetare. https://github.com/ovidiuboticiu/test-sintaxa-prompt
+Boticiu, O. (2026). *Are o „sintaxă de comandă” vreun efect asupra creativității unui model de limbaj? Un experiment preînregistrat cu linia //Dev_Lab_Op_Mode --creative pe cinci modele locale.* Raport tehnic de cercetare, versiunea 1.0.2. Zenodo. https://doi.org/10.5281/zenodo.25495419
 
 Datele de citare sunt și în `CITATION.cff`.
 
